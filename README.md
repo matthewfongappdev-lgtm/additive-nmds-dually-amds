@@ -1,6 +1,6 @@
 # Additive near-MDS codes versus dually almost-MDS codes
 
-Lean 4 proof by Matthew Fong (Tonbridge School, Tonbridge, UK), December 2026.
+Lean 4 proof by Matthew Fong (Tonbridge School, Tonbridge, UK), December 2026. The proof was found with AI assistance (Claude and GPT) and checked in Lean. No human referee has checked the result.
 
 **Source.** The question of [arXiv:2612.27234](https://arxiv.org/abs/2612.27234) on when the maximum length of additive dually-AMDS codes is smaller than that of additive NMDS codes, for dimension k = m + r with 0 < r < m.
 
